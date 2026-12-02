@@ -7,5 +7,5 @@ kkkkkkg
 kkkk
 kkkkkkk
 kkgg
-n
+ng
 g
