@@ -1,12 +1,1 @@
 #System-Design
-k
-y
-v
-v
-fg
-ggg
-g
-ggg
-gggg  
-gg
-b
