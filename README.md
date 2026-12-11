@@ -1,5 +1,1 @@
 #System-Design
-k
-k
-,
-,
