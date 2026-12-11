@@ -1,12 +1,1 @@
 #System-Design
-h
-k
-k
-j
-j
-j
-jj
-hh
-hhh
-hn
-n
