@@ -7,6 +7,5 @@ i,n
 ,,
 ,,
 ,gj
-hjh
-g
+hg
 j
