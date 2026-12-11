@@ -6,6 +6,6 @@ i,n
 ,hh
 ,,
 ,,
-,gj
+,gjr
 hg
 j
