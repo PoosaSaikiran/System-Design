@@ -1,11 +1,1 @@
 #System-Design
-,
-j
-j
-j
-j
-j
-jj
-jj
-j
-j
