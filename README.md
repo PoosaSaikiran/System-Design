@@ -1,11 +1,1 @@
 #System-Design
-k
-k
-k
-k
-k
-k
-kk
-k
-hhh
-h
