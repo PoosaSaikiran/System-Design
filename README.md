@@ -1,13 +1,2 @@
 #System-Design
 h
-h
-h
-h
-h
-h
-hj
-h
-g
-jj
-jj
-j
