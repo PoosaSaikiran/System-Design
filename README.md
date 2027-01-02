@@ -10,6 +10,6 @@ v
 v
 v
 cvc
-v
+c
 v
 v
